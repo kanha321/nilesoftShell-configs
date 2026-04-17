@@ -1,0 +1,12 @@
+# Runtime binaries and logs
+shell.exe
+shell.dll
+shell.log
+*.exe
+*.dll
+*.log
+
+# Editor and OS cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
